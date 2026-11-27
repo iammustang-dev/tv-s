@@ -1,7 +1,7 @@
 {
   "name": "tv-shell-service",
   "appName": "TVShell",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "TV diagnostic and shell service",
   "packageType": "app",
   "appPath": "app/index.html",
