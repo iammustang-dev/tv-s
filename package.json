@@ -1,0 +1,14 @@
+{
+  "name": "tv-shell-service",
+  "appName": "TVShell",
+  "version": "1.0.0",
+  "description": "TV diagnostic and shell service",
+  "packageType": "app",
+  "appPath": "app/index.html",
+  "serviceFile": "service.js",
+  "keys": [],
+  "repository": {
+    "url": "https://github.com/iammustang-dev/tv-shell-service"
+  },
+  "license": "MIT"
+}
