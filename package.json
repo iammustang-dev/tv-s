@@ -1,7 +1,7 @@
 {
   "name": "tv-enum-v4",
   "appName": "TVEnum",
-  "version": "4.0.0",
+  "version": "5.0.0",
   "description": "TV diagnostic and shell service",
   "packageType": "app",
   "appPath": "app/index.html",
